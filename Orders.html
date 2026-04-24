@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>كل الطلبات</title>
+</head>
+
+<body>
+
+<h1>📋 كل الطلبات</h1>
+<p id="points"></p>
+
+<div id="ordersContainer"></div>
+
+<script>
+function loadOrders() {
+    let orders = JSON.parse(localStorage.getItem("orders")) || [];
+    let points = localStorage.getItem("points") || 0;
+
+    document.getElementById("points").innerText =
+        "⭐ نقاطك: " + points;
+
+    let container = document.getElementById("ordersContainer");
+
+    container.innerHTML = "";
+
+    orders.forEach((order, index) => {
+
+        let itemsHTML = "";
+
+        order.items.forEach(item => {
+            itemsHTML += `<li>${item.name} - ${item.price} دينار</li>`;
+        });
+
+        container.innerHTML += `
+            <div style="border:1px solid #ccc; padding:10px; margin:10px;">
+                <h3>طلب رقم ${index + 1}</h3>
+                <p>⏰ ${order.time}</p>
+                <p>💰 ${order.finalTotal} دينار</p>
+                <ul>${itemsHTML}</ul>
+            </div>
+        `;
+    });
+}
+
+loadOrders();
+</script>
+
+</body>
+</html>

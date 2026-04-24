@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>السلة</title>
+<link rel="stylesheet" href="cart.css">
+</head>
+
+<body>
+
+<h2>🛒 عربة التسوق</h2>
+
+<div id="cartItems"></div>
+
+<br>
+
+<button onclick="confirmOrder(true)">استخدم النقاط 🎁</button>
+<button onclick="confirmOrder()">تأكيد الطلب</button>
+
+<br><br>
+
+ <span id="cartCount">0</span>
+
+<script src="cart.js"></script>
+<script>
+    displayCart();
+</script>
+
+</body>
+</html>

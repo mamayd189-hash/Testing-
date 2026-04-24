@@ -1,0 +1,278 @@
+
+
+.hero{
+  background-image:url("https://i.postimg.cc/YqfHd7mj/Untitled-design.png");
+  background-size:cover;
+  background-repeat:no-repeat;
+  background-position:center;
+  background-attachment:scroll;
+}
+
+body {
+  font-family: 'Satisfy', serif;
+  background: #8D0000;
+  margin:0;
+}
+
+/* NAVBAR */
+.navbar {
+  gap: 2vw;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 2% 5%;
+  background-image:url("https://i.postimg.cc/YqfHd7mj/Untitled-design.png");
+  background-size:cover;
+  background-position:center;
+  display: flex;
+  align-items: center;
+  z-index: 1000;
+ 
+}
+
+.nav-logo {
+  font-size: clamp(18px, 4vw, 30px);
+  letter-spacing: 3px;
+  color:white;
+}
+
+.links {
+  display:flex;
+  gap: 3vw;
+  font-size: clamp(16px, 3vw, 28px);
+}
+
+.links a{
+  color:white;
+  text-decoration:none;
+}
+
+/* HERO */
+.hero {
+  width:100%;
+  min-height:100vh;
+  display: flex;
+  justify-content: center;
+  align-items:center;
+  padding-top: 100px;
+}
+
+.hero-overlay {
+  width:100%;
+  position:absolute;
+  inset: 0;
+  z-index:1;
+}
+
+.hero-glass {
+  width:90%;
+  max-width:700px;
+  min-height:200px;
+  position:relative;
+  z-index:2;
+  backdrop-filter: blur(25px);
+  padding: 5%;
+  border-radius: 25px;
+  text-align:center;
+}
+
+.hero-title {
+  width:100%;
+  margin-top:5%;
+  font-size: clamp(28px, 8vw, 80px);
+  letter-spacing: 3px;
+  text-align:center;
+}
+
+.hero-title img{
+  max-width:100%;
+  height:auto;
+  border-radius:20px;
+}
+
+/* CONTACT */
+.contact-section {
+  padding: 8% 5%;
+  display: flex;
+  justify-content: center;
+  gap: 5%;
+  flex-wrap: wrap;
+  background-color:#620202;
+  color:white;
+}
+
+.contact-box {
+  text-align: center;
+  margin: 10px;
+}
+
+.contact-title {
+  font-size: clamp(18px, 3vw, 26px);
+  margin-bottom: 10px;
+}
+
+.whatsapp-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #25D366;
+  color: white;
+  border-radius: 30px;
+  text-decoration: none;
+}
+
+/* FOOTER */
+.footer {
+  padding: 5%;
+  text-align: center;
+  background-color:#F11B1B;
+  color:white;
+}
+
+.footer-logo {
+  font-size: clamp(18px, 3vw, 24px);
+  letter-spacing: 3px;
+}
+
+.footer-copy {
+  margin-top: 10px;
+  opacity: 0.7;
+}
+
+/* HOVER */
+.links a:hover {
+  color:#ff8800; 
+}
+
+
+.item2{
+width:100%;
+font-size:15px;
+padding:14px;
+line-height:70px;
+position:absolute;
+font-family: Specimen;
+align-items:center;
+}
+
+
+.item2 a{
+   color:black;
+   font-size:40px;
+   position:center;
+   font-family: Specimen;
+   text-decoration:none;
+    text-align:center;
+    align-items:center;
+   }
+
+.image img{
+ width:100%;
+display:flex;
+}
+
+
+.title{
+font-family: 'Satisfy';
+font-style:italic;
+font-size:70px;
+font-weight:900;
+color:#A65252;
+text-align:center;
+}
+
+.menu{padding:35px;}
+.alhibiz {
+    width: 40%;
+    float: left;
+    text-align: center;
+    padding: 15px;
+}
+
+/* الصورة */
+.alhibiz img {
+    width: 100%;
+    border-radius: 20px;
+    height:220px;
+    object-fit:cover;
+    display:block;
+    /*margin-bottom: 5px; *//* 👈 مسافة تحت الصورة */
+}
+
+/* الاسم */
+.alhibiz h3 {
+    /*margin: 5px 0;*/
+}
+
+/* السعر */
+.price {
+    /*margin: 5px 0;*/
+    font-size: 20px;
+}
+
+/* الزر */
+.alhibiz button {
+    /*margin-top: 5px;*/
+    padding: 8px 15px;
+}
+
+.cart1{
+z-index:300000;
+ position:absolute;
+ position: fixed;
+    top: 50px;
+    left: 50px;
+    font-size: 50px;
+    background: white;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 5px 4px 50px;
+
+    /* حركة خفيفة */
+    animation: float 4s infinite ease-in-out;
+
+}
+
+
+
+.cart2 {
+    position: fixed;
+    top: 40px;
+    left: 50px;
+    width: 50px;
+    height: 50px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+    z-index: 999;
+    cursor: pointer;
+}
+
+/* العداد */
+#cartCount {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background: red;
+    color: white;
+    border-radius: 50%;
+    padding: 4px 7px;
+    font-size: 12px;
+}
+
+/* اهتزاز */
+@keyframes shake {
+    0% { transform: rotate(0); }
+    25% { transform: rotate(10deg); }
+    50% { transform: rotate(-10deg); }
+    75% { transform: rotate(10deg); }
+    100% { transform: rotate(0); }
+}
+
+.shake {
+    animation: shake 0.4s;
+}
